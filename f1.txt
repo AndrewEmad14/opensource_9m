@@ -1,2 +1,2 @@
 hello iti
-secret=conflict
+a conflict
